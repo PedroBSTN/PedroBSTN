@@ -65,6 +65,8 @@ I enjoy learning new technologies, solving problems, and transforming ideas into
     width="100"
   />
 
+  aa
+
 MIT represents innovation, research, and the constant pursuit of technological excellence.
 
 A destination that inspires ambitious ideas, bold projects, and a lifelong commitment to learning.
